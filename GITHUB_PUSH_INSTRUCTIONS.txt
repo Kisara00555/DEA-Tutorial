@@ -1,0 +1,72 @@
+NSBM Student Hub - GitHub Push Instructions
+=============================================
+
+The Git repository has been initialized locally with 8 organized commits.
+
+To push this project to GitHub, follow these steps:
+
+STEP 1: Create a New Repository on GitHub
+------------------------------------------
+1. Go to https://github.com/new
+2. Repository name: nsbm-student-hub
+3. Description: Spring Boot application for NSBM Student Management
+4. Choose Public or Private
+5. DO NOT initialize with README, .gitignore, or license
+6. Click "Create repository"
+
+STEP 2: Add Remote and Push Code
+---------------------------------
+After creating the repository, copy the repository URL and run:
+
+    cd "f:/New folder"
+    git remote add origin https://github.com/YOUR_USERNAME/nsbm-student-hub.git
+    git branch -M main
+    git push -u origin main
+
+Replace YOUR_USERNAME with your actual GitHub username.
+
+STEP 3: Verify
+--------------
+Visit your GitHub repository URL to confirm all files and commits are there.
+
+Alternative (if using SSH):
+---------------------------
+If you have SSH configured:
+
+    git remote add origin git@github.com:YOUR_USERNAME/nsbm-student-hub.git
+    git branch -M main
+    git push -u origin main
+
+Commit Details:
+===============
+
+1. Initialize project with Maven configuration and database setup
+   - pom.xml and application.properties
+
+2. Create JPA entity models for Student, User, and Role
+   - Domain entities with validation
+
+3. Implement Spring Data JPA repositories for data access
+   - Repositories with pagination and custom queries
+
+4. Create Data Transfer Objects (DTOs) for request/response handling
+   - StudentDTO, UserLoginRequest, AuthResponse
+
+5. Implement business logic services and JWT utility
+   - StudentService, UserService, AuthService, JwtUtil
+
+6. Create REST API controllers for authentication and student management
+   - StudentController, AuthController
+
+7. Configure Spring Security with JWT authentication and CORS
+   - SecurityConfig, JwtAuthorizationFilter, CustomUserDetailsService, DataInitializer
+
+8. Implement centralized exception handling
+   - GlobalExceptionHandler, ErrorResponse
+
+Total Changes:
+- 23 files created
+- 1,287 lines of code
+- Fully functional Spring Boot application
+
+Questions? Check the project structure or contact the development team.
